@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Damus App — Pricing</title>
+      <meta name="description" content="Three pricing tiers and a CSS‑only FAQ accordion." />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+      <link rel="stylesheet" href="./styles.css" />
+   </head>
+   <body>
+      <a class="skip-link" href="#main">Skip to content</a>
+      <header class="site-header">
+         <div class="container header-inner">
+            <a class="brand" href="/">Damus App</a>
+            <nav aria-label="Primary">
+               <ul class="nav">
+                  <li><a href="./index.html#features">Features</a></li>
+                  <li><a class="btn btn-sm" href="#plans">Get Started</a></li>
+               </ul>
+            </nav>
+         </div>
+      </header>
+      <main id="main">
+         <section class="section">
+            <div class="container">
+               <h1 class="section-title">Simple, predictable pricing</h1>
+               <p class="muted">Start free. Scale when you’re ready.</p>
+               <div id="plans" class="grid pricing">
+                  <article class="card plan">
+                     <h2>Starter</h2>
+                     <p class="price"><span class="amount">$0</span> <span class="period">/mo</span></p>
+                     <ul class="features-list">
+                        <li>1 project</li>
+                        <li>Community support</li>
+                        <li>Basic analytics</li>
+                     </ul>
+                     <a class="btn btn-block" href="#">Choose Starter</a>
+                  </article>
+                  <article class="card plan plan--featured" aria-label="Most popular plan">
+                     <div class="badge">Most Popular</div>
+                     <h2>Pro</h2>
+                     <p class="price"><span class="amount">$12</span> <span class="period">/mo</span></p>
+                     <ul class="features-list">
+                        <li>Unlimited projects</li>
+                        <li>Priority email support</li>
+                        <li>Advanced analytics</li>
+                     </ul>
+                     <a class="btn btn-block" href="#">Choose Pro</a>
+                  </article>
+                  <article class="card plan">
+                     <h2>Business</h2>
+                     <p class="price"><span class="amount">$39</span> <span class="period">/mo</span></p>
+                     <ul class="features-list">
+                        <li>Team seats</li>
+                        <li>SSO & roles</li>
+                        <li>Dedicated support</li>
+                     </ul>
+                     <a class="btn btn-block" href="#">Choose Business</a>
+                  </article>
+               </div>
+            </div>
+         </section>
+         <!-- FAQ (CSS-only via <details>) -->
+         <section class="section">
+            <div class="container">
+               <h2 class="section-title">FAQ</h2>
+               <div class="faq">
+                  <details>
+                     <summary>Can I use the free plan for production?</summary>
+                     <p>Yes, the Starter plan is great for small projects and prototypes.</p>
+                  </details>
+                  <details>
+                     <summary>Can I cancel anytime?</summary>
+                     <p>Absolutely. Plans are billed monthly; cancel with no penalties.</p>
+                  </details>
+                  <details>
+                     <summary>Do you offer student discounts?</summary>
+                     <p>We do. Contact support with proof of enrollment to get a coupon.</p>
+                  </details>
+               </div>
+            </div>
+         </section>
+      </main>
+      <footer class="site-footer">
+         <div class="container footer-inner">
+            <p>© <span id="year"></span> Damus App Inc.</p>
+            <nav aria-label="Footer">
+               <ul class="nav footer-nav">
+                  <li><a href="./index.html#features">Features</a></li>
+                  <li><a href="#plans">Pricing</a></li>
+                  <li><a href="#">Terms</a></li>
+               </ul>
+            </nav>
+         </div>
+      </footer>
+      <script>
+         document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+   </body>
+</html>

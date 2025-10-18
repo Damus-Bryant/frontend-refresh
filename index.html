@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Damus App — Build Faster with Simplicity</title>
+      <meta name="description" content="A clean, responsive landing page with hero, features, and CTA." />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+      <link rel="stylesheet" href="./styles.css" />
+   </head>
+   <body>
+      <a class="skip-link" href="#main">Skip to content</a>
+      <header class="site-header">
+         <div class="container header-inner">
+            <a class="brand" href="/">Damus App</a>
+            <nav aria-label="Primary">
+               <ul class="nav">
+                  <li><a href="#features">Features</a></li>
+                  <li><a href="./pricing.html">Pricing</a></li>
+                  <li><a class="btn btn-sm" href="#cta">Get Started</a></li>
+               </ul>
+            </nav>
+         </div>
+      </header>
+      <main id="main">
+         <!-- HERO -->
+         <section class="hero">
+            <div class="container hero-inner">
+               <div class="hero-copy">
+                  <h1>Simple apps for everyday work, ridiculously fast.</h1>
+                  <p class="lead">"Damus App" gives you the essentials—no bloat—so you can focus on what matters: your users.</p>
+                  <div class="hero-cta">
+                     <a class="btn" href="#cta">Start free</a>
+                     <a class="btn btn-ghost" href="./pricing.html">See pricing</a>
+                  </div>
+               </div>
+               <div class="hero-art" role="img" aria-label="Abstract preview of dashboard cards">
+                  <!-- Decorative block for now; replace with an illustration or screenshot later -->
+                  <div class="art-card"></div>
+                  <div class="art-card"></div>
+                  <div class="art-card"></div>
+               </div>
+            </div>
+         </section>
+         <!-- FEATURES -->
+         <section id="features" class="section">
+            <div class="container">
+               <h2 class="section-title">Everything you need, nothing you don’t</h2>
+               <div class="grid features">
+                  <article class="card">
+                     <h3>Fast by default</h3>
+                     <p>Minimal CSS, optimized images, and best practices out of the box.</p>
+                  </article>
+                  <article class="card">
+                     <h3>Accessible</h3>
+                     <p>Semantic HTML, focus styles, skip links, and readable contrast.</p>
+                  </article>
+                  <article class="card">
+                     <h3>Responsive</h3>
+                     <p>Mobile‑first layout scales cleanly from phones to desktops.</p>
+                  </article>
+                  <article class="card">
+                     <h3>Dark mode</h3>
+                     <p>Respects user preference with <code>prefers-color-scheme</code>.</p>
+                  </article>
+                  <article class="card">
+                     <h3>Deploy-ready</h3>
+                     <p>Static files work on GitHub Pages, Netlify, or Vercel.</p>
+                  </article>
+                  <article class="card">
+                     <h3>Clean structure</h3>
+                     <p>Easy to extend with more sections or components.</p>
+                  </article>
+               </div>
+            </div>
+         </section>
+         <!-- CTA STRIP -->
+         <section id="cta" class="cta">
+            <div class="container cta-inner">
+               <h2>Ready to ship faster?</h2>
+               <p>Start with the free plan. Upgrade any time.</p>
+               <a class="btn btn-lg" href="./pricing.html">Choose a plan</a>
+            </div>
+         </section>
+      </main>
+      <footer class="site-footer">
+         <div class="container footer-inner">
+            <p>© <span id="year"></span> Damus App Inc.</p>
+            <nav aria-label="Footer">
+               <ul class="nav footer-nav">
+                  <li><a href="#features">Features</a></li>
+                  <li><a href="./pricing.html">Pricing</a></li>
+                  <li><a href="#">Privacy</a></li>
+               </ul>
+            </nav>
+         </div>
+      </footer>
+      <script>
+         // Only for dynamic year (no app logic)
+         document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+   </body>
+</html>
